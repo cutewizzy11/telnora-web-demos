@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Greenfield Agro Processing","description":"Farm produce, processed and delivered in bulk","telephone":"+2348000000003","email":"sales@greenfield.example","address":{"@type":"PostalAddress","streetAddress":"Industrial Estate, Makurdi","addressLocality":"Makurdi","addressCountry":"NG"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Greenfield Agro Processing","description":"Farm produce, processed and delivered in bulk","telephone":"+2348000000003","email":"sales@greenfield.example","address":{"@type":"PostalAddress","streetAddress":"Industrial Estate","addressLocality":"Makurdi","addressCountry":"NG"}}</script>
 <style>
 :root{--a:#16a34a;--d:#0b1f12;--s:#e7f5ea;--t:#17202b;--m:#5b6676;--r:20px;--ease:cubic-bezier(.2,.75,.2,1);--pad:clamp(18px,4vw,28px)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
@@ -32,6 +32,7 @@ nav a:not(.btn):hover{color:var(--d)}nav a:not(.btn):hover::after{transform:scal
 .burger{display:none;width:46px;height:46px;border:0;background:transparent;cursor:pointer;position:relative;z-index:80;border-radius:50%}
 .burger i{position:absolute;left:13px;right:13px;height:2px;background:var(--d);border-radius:2px;transition:transform .4s var(--ease),top .4s var(--ease),opacity .2s,background .3s}
 .burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:23px}.burger i:nth-child(3){top:29px}
+header.open{backdrop-filter:none;-webkit-backdrop-filter:none}
 .open .burger i{background:#fff}.open .burger i:nth-child(1){top:23px;transform:rotate(45deg)}.open .burger i:nth-child(2){opacity:0}.open .burger i:nth-child(3){top:23px;transform:rotate(-45deg)}
 .open .logo{color:#fff}
 .menu{position:fixed;inset:0;z-index:75;background:var(--d);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:90px var(--pad) 40px;clip-path:circle(0 at calc(100% - 40px) 34px);transition:clip-path .7s var(--ease);visibility:hidden}
@@ -46,7 +47,7 @@ nav a:not(.btn):hover{color:var(--d)}nav a:not(.btn):hover::after{transform:scal
 .btn::after{content:"";position:absolute;top:0;bottom:0;width:60%;left:-80%;background:linear-gradient(100deg,transparent,#fff5,transparent);transform:skewX(-20deg);pointer-events:none}
 .btn .ic{transition:transform .35s var(--ease)}
 .btn:active{transform:translate(var(--mx),var(--my)) scale(.96)}
-.lb{position:relative;display:inline-block;overflow:hidden;height:1.5em;line-height:1.5em;vertical-align:middle}
+.lb{position:relative;display:inline-block;white-space:nowrap;overflow:hidden;height:1.5em;line-height:1.5em;vertical-align:middle}
 .lb>b{position:relative;display:block;font-weight:inherit;transition:transform .5s var(--ease)}
 .lb>b::after{content:attr(data-t);position:absolute;left:0;top:100%;white-space:nowrap}
 .btn:active .lb>b{transform:translateY(-100%)}
@@ -73,7 +74,7 @@ nav a.active:not(.btn){color:var(--d)}nav a.active:not(.btn)::after{transform:sc
 @keyframes float{to{transform:translate(120px,80px)}}
 .hero .wrap{position:relative;z-index:2;width:100%}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding:7px 14px;border:1px solid #fff4;border-radius:999px;margin-bottom:22px;backdrop-filter:blur(6px);background:#ffffff14;animation:fade 1s .1s both}
-.hero h1{font-size:clamp(34px,5.6vw,64px);max-width:560px;margin-bottom:.45em}
+.hero h1{font-size:clamp(34px,4.8vw,60px);max-width:520px;margin-bottom:.45em}
 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em}.w>span{display:inline-block;transform:translateY(110%);animation:wup .9s var(--ease) forwards;animation-delay:calc(var(--i,0)*70ms + 250ms)}
 @keyframes wup{to{transform:none}}@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .hero p{font-size:clamp(16px,2vw,19px);max-width:500px;opacity:.92;animation:fade 1s .9s both}
@@ -123,7 +124,7 @@ ol.steps b{display:block;font-size:19px;margin-bottom:4px}ol.steps span{color:va
 /* about */
 .about{background:var(--s)}.two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,52px);align-items:start}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin-top:30px}
-.stats div{background:#fff;border-radius:16px;padding:18px}.stats strong{display:block;font:700 clamp(26px,4vw,34px) 'Sora',serif;color:var(--a);line-height:1.1}.stats span{font-size:13px;color:var(--m)}
+.stats div{background:#fff;border-radius:16px;padding:18px;min-width:0}.stats strong{display:block;overflow-wrap:anywhere;font:700 clamp(22px,6vw,34px) 'Sora',serif;color:var(--a);line-height:1.1}.stats span{font-size:13px;color:var(--m)}
 ul.why{list-style:none;margin:0;padding:0;display:grid;gap:14px}ul.why li{background:#fff;border-radius:16px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
 ul.why .ic{color:#fff;background:var(--a);border-radius:12px;padding:9px;width:40px;height:40px;margin-top:2px}
 ul.why b{display:block}ul.why span{color:var(--m);font-size:15px}
@@ -209,7 +210,7 @@ footer{background:#000;color:#fff9;font-size:14px;padding:24px 0}
   <h2 class="rv">Talk to us</h2><p class="lead rv">Send a message and we will reply the same day.</p>
   <div class="cgrid">
     <div class="rv">
-      <p class="crow"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Address</small>Industrial Estate, Makurdi, Makurdi</span></p>
+      <p class="crow"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><small>Address</small>Industrial Estate, Makurdi</span></p>
       <p class="crow"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><small>Phone / WhatsApp</small><a href="tel:+2348000000003">+2348000000003</a></span></p>
       <p class="crow"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg><span><small>Email</small><a href="mailto:sales@greenfield.example">sales@greenfield.example</a></span></p>
       <p class="crow"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><small>Hours</small>Mon-Sat 8am-5pm</span></p>
@@ -227,7 +228,7 @@ footer{background:#000;color:#fff9;font-size:14px;padding:24px 0}
 <div class="mbar" id="mbar"><a class="btn " href="https://wa.me/2348000000003?text=Hello%20Greenfield%20Agro%20Processing%2C%20I%20found%20your%20website%20and%20would%20like%20to%20know%20more."><span class="lb"><b data-t="Request a quote">Request a quote</b></span><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
 <script>
 (function(){
-var D=document,W=window,shot=location.hash==='#shot';
+var D=document,W=window,shot=location.hash.indexOf('#shot')===0;
 if(shot)D.documentElement.insertAdjacentHTML('beforeend','<style>*{animation:none!important;transition:none!important}.rv{opacity:1!important;transform:none!important}.w>span{transform:none!important}.story p span{opacity:1!important}.hero p,.hero .row,.eyebrow,.hcard{opacity:1!important}</style>');
 D.querySelectorAll('.hero h1 .w>span').forEach(function(s,i){s.style.setProperty('--i',i)});
 D.querySelectorAll('.grid .rv,.stats .rv,ul.why .rv,ol.steps .rv').forEach(function(e,i){e.style.setProperty('--d',(i%4)*90+'ms')});
